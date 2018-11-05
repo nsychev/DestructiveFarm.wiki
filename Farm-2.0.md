@@ -73,7 +73,7 @@
 
 ## Методы Client API
 
-### ping (GET)
+### check_token (GET)
 
 Проверяет статус авторизации.
 
